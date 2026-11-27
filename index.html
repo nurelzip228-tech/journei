@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Northstar — журнал о красивых местах и путешествиях.">
+  <title>Northstar — ближе к приключениям</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#"><span class="logo-mark">✦</span> northstar</a>
+    <nav class="nav">
+      <a href="#destinations">Направления</a>
+      <a href="#story">Наша история</a>
+      <a href="#newsletter">Контакты</a>
+    </nav>
+    <a class="header-cta" href="#destinations">Исследовать <span>↗</span></a>
+    <button class="menu-toggle" aria-label="Открыть меню">☰</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> ЖУРНАЛ ДЛЯ ЛЮБОПЫТНЫХ</p>
+        <h1>Мир больше,<br>чем кажется<span>.</span></h1>
+        <p class="hero-text">Открывай места, которые вдохновляют. Собирай впечатления, находи новые маршруты и не переставай удивляться.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#destinations">Найти вдохновение <span>→</span></a>
+          <a class="text-link" href="#story">Узнать о нас <span>↗</span></a>
+        </div>
+        <div class="hero-note"><div class="avatars"><i>А</i><i>М</i><i>Д</i></div><span><b>12 000+</b> человек уже с нами</span></div>
+      </div>
+      <div class="hero-art">
+        <img src="images/hero-mountains.svg" alt="Иллюстрация горного озера на рассвете">
+        <div class="floating-card"><span class="pin">⌖</span><div><b>Иссык-Куль, Кыргызстан</b><small>Место, куда хочется вернуться</small></div></div>
+        <div class="vertical-label">COLLECT MOMENTS, NOT THINGS</div>
+      </div>
+    </section>
+
+    <section class="destinations section" id="destinations">
+      <div class="section-heading">
+        <div><p class="eyebrow">ВЫБИРАЙ СВОЙ МАРШРУТ</p><h2>Места, которые<br><em>запоминаются</em></h2></div>
+        <p class="section-intro">От спокойных озёр до горных троп — вдохновение для следующего путешествия уже здесь.</p>
+      </div>
+      <div class="destination-grid">
+        <article class="destination-card card-large">
+          <img src="images/card-lake.svg" alt="Горное озеро среди зелёных холмов">
+          <div class="card-overlay"><span class="tag">ПРИРОДА</span><h3>Тишина у озера</h3><p>Иссык-Куль · Кыргызстан</p></div>
+          <span class="card-arrow">↗</span>
+        </article>
+        <article class="destination-card">
+          <img src="images/card-city.svg" alt="Сказочный старинный город">
+          <div class="card-overlay"><span class="tag">ГОРОДА</span><h3>Улицы с историей</h3><p>Самарканд · Узбекистан</p></div>
+          <span class="card-arrow">↗</span>
+        </article>
+        <article class="destination-card">
+          <img src="images/card-desert.svg" alt="Песчаные дюны на закате">
+          <div class="card-overlay"><span class="tag">ПРИКЛЮЧЕНИЯ</span><h3>Золотые горизонты</h3><p>Пустыня · Марокко</p></div>
+          <span class="card-arrow">↗</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="quote-section" id="story">
+      <div class="quote-mark">“</div>
+      <p>Путешествие начинается не тогда, когда покупаешь билет. Оно начинается, когда решаешь посмотреть на мир по-новому.</p>
+      <span>— ФИЛОСОФИЯ NORTHSTAR</span>
+    </section>
+
+    <section class="newsletter section" id="newsletter">
+      <div><p class="eyebrow">ПИСЬМА ИЗ МИРА</p><h2>Немного вдохновения<br><em>в твоём почтовом ящике.</em></h2></div>
+      <form class="subscribe-form">
+        <label class="sr-only" for="email">Твоя почта</label>
+        <input id="email" type="email" placeholder="Твой email" required>
+        <button type="submit">Подписаться <span>→</span></button>
+      </form>
+      <p class="form-message" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="logo" href="#"><span class="logo-mark">✦</span> northstar</a><span>Создано для тех, кто любит открывать новое.</span><span>© 2026 Northstar</span></footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
